@@ -1,0 +1,71 @@
+// As 38 páginas do Notion, na ordem de estudo. "praticas" é a quantidade de exercícios.
+export const FASES = [
+  {
+    nome: 'Base',
+    pedagio: ['Cinco consultas SQL sem ajuda', 'Repositório no GitHub', 'Script que limpa os dados', 'Painel de uma página no Power BI', 'Taxa no prazo explicada'],
+    paginas: [
+      { id: 'git-e-github-inicio', nome: 'Git e GitHub', nivel: 'início', area: 'dev', notion: '4c0bd9f315de4f1e8ebc6caf4ea7d466', praticas: 2, topicos: ['Commits e histórico', 'Repositório remoto', 'Branches e merge'] },
+      { id: 'sql-inicio', nome: 'SQL', nivel: 'início', area: 'dados', notion: '63b022d4b0e144149abc4da091daafbc', praticas: 6, topicos: ['SELECT, WHERE e ORDER BY', 'Agregações e GROUP BY', 'JOINs', 'NULL e CASE WHEN', 'Datas e textos', 'INSERT, UPDATE e DELETE'] },
+      { id: 'logica-inicio', nome: 'Lógica', nivel: 'início', area: 'dev', notion: '8b6cde38c9be4b0bb987290d5d4b7d58', praticas: 3, topicos: ['Variáveis, condições e laços', 'Funções', 'Como a internet funciona', 'Terminal'] },
+      { id: 'python-inicio', nome: 'Python', nivel: 'início', area: 'dev', notion: '916e094c4bda40debf1be59627128b87', praticas: 3, topicos: ['Tipos e coleções', 'Laços e compreensões', 'Erros e exceções', 'Ambientes e pacotes'] },
+      { id: 'power-bi-inicio', nome: 'Power BI', nivel: 'início', area: 'dados', notion: 'a275191926b2436e8ffb65a23fdf54ce', praticas: 3, topicos: ['Importar e conectar fontes', 'Power Query', 'Relacionamentos', 'Visuais e formatação', 'Medida ou coluna calculada'] },
+      { id: 'python-para-dados-inicio', nome: 'Python para dados', nivel: 'início', area: 'dados', notion: '182a7f594e5a4e93888d0701cdbd8052', praticas: 2, topicos: ['Arquivos CSV, Excel e JSON', 'Seleção e filtro', 'Limpeza'] },
+      { id: 'estatistica-inicio', nome: 'Estatística', nivel: 'início', area: 'dados', notion: '2a4aec10fe1247d09da27db5b2020f43', praticas: 3, topicos: ['Medidas descritivas', 'Perguntas de negócio e KPIs'] },
+      { id: 'principios-de-software-inicio', nome: 'Princípios de software', nivel: 'início', area: 'dev', notion: '3c031720abec41cab963bc357d72e5e7', praticas: 3, topicos: ['Código limpo', 'DRY, KISS e YAGNI'] },
+      { id: 'engenharia-de-dados-inicio', nome: 'Engenharia de dados', nivel: 'início', area: 'dados', notion: '73e508b434684bb3ba5c4931417584a4', praticas: 3, topicos: ['ETL e ELT', 'OLTP e OLAP'] },
+    ],
+  },
+  {
+    nome: 'Júnior',
+    pedagio: ['Limpeza em pandas com registro do que saiu', 'Medidas em DAX com meta e período anterior', 'Testes das regras de cálculo', 'README que explica a decisão'],
+    paginas: [
+      { id: 'sql-meio', nome: 'SQL', nivel: 'meio', area: 'dados', notion: '8692d9f9cf5e4538a0acf9a33b2692ee', praticas: 6, topicos: ['Subconsultas e CTEs', 'Window functions', 'UNION, INTERSECT e EXCEPT', 'Criação de tabelas', 'Views e procedures', 'Limpeza de dados em SQL'] },
+      { id: 'python-meio', nome: 'Python', nivel: 'meio', area: 'dev', notion: 'a70323ea1b8f4b80866fe41d8d205423', praticas: 2, topicos: ['Orientação a objetos', 'Tipagem', 'Módulos e organização', 'Logging e configuração'] },
+      { id: 'python-para-dados-meio', nome: 'Python para dados', nivel: 'meio', area: 'dados', notion: 'a91418179694423d9f218e9d078bc370', praticas: 3, topicos: ['pandas, groupby e merge', 'pandas, datas e pivot', 'NumPy', 'Gráficos em Python', 'Consumo de APIs', 'Python com banco'] },
+      { id: 'power-bi-meio', nome: 'Power BI', nivel: 'meio', area: 'dados', notion: 'ef3e204ef38b44e680ce0d5a8a9752e5', praticas: 5, topicos: ['Modelo estrela', 'DAX básico', 'CALCULATE e contexto', 'Inteligência de tempo', 'Navegação do relatório', 'Publicação e atualização'] },
+      { id: 'git-e-github-meio', nome: 'Git e GitHub', nivel: 'meio', area: 'dev', notion: '044f61dcc84f47419051170afa764998', praticas: 1, topicos: ['Pull request e revisão', 'Desfazer com segurança', 'Rebase, stash e cherry-pick', 'Fluxos de trabalho'] },
+      { id: 'principios-de-software-meio', nome: 'Princípios de software', nivel: 'meio', area: 'dev', notion: '38fc1113843e4f229f42d8f1e60ea456', praticas: 1, topicos: ['SOLID', 'Refatoração', 'Padrões de projeto', 'Arquitetura em camadas'] },
+      { id: 'testes-e-qualidade-todos', nome: 'Testes e qualidade', nivel: 'todos', area: 'dev', notion: '3ebaa4bc71b840dda806f5fc517c35a9', praticas: 1, topicos: ['Teste unitário', 'Fixtures, mocks e parametrização', 'Teste de integração', 'Lint e formatação', 'TDD e ponta a ponta'] },
+      { id: 'logica-meio-e-avancado', nome: 'Lógica', nivel: 'meio e avançado', area: 'dev', notion: '6667e4e7ff604f4bbb59cd658c25208b', praticas: 1, topicos: ['Estruturas de dados', 'Complexidade', 'Busca e ordenação', 'Recursão, grafos e programação dinâmica'] },
+      { id: 'estatistica-meio', nome: 'Estatística', nivel: 'meio', area: 'dados', notion: 'f778377766e04d66bfdc0f9c44cefc6c', praticas: 1, topicos: ['Probabilidade e distribuições', 'Correlação e causalidade', 'Contar história com dados'] },
+      { id: 'carreira-todos', nome: 'Carreira', nivel: 'todos', area: 'dev', notion: '3c3c58e28c1c403cb6d1258d7d8ea69e', praticas: 1, topicos: ['README e portfólio', 'Métodos ágeis', 'Entrevista técnica', 'Inglês técnico'] },
+    ],
+  },
+  {
+    nome: 'Engenharia',
+    pedagio: ['Camadas bronze, prata e ouro', 'Uma API que serve a camada ouro', 'Tudo em Docker, com um comando', 'Testes rodando a cada push'],
+    paginas: [
+      { id: 'ci-cd-e-nuvem-inicio', nome: 'CI/CD e nuvem', nivel: 'início', area: 'dev', notion: '5deec5749d57406787cdb4f45c846626', praticas: 1, topicos: ['Linux básico'] },
+      { id: 'backend-e-apis-inicio-e-meio', nome: 'Backend e APIs', nivel: 'início e meio', area: 'dev', notion: 'd59968d0d18c45fc8627653679ea3ff0', praticas: 1, topicos: ['HTTP e REST', 'FastAPI', 'Banco na aplicação', 'Autenticação', 'Erros e contratos'] },
+      { id: 'ci-cd-e-nuvem-meio', nome: 'CI/CD e nuvem', nivel: 'meio', area: 'dev', notion: 'f8772d8b917149b7977c45f715c365d4', praticas: 2, topicos: ['Docker', 'Docker Compose', 'Integração contínua', 'Entrega e deploy contínuos', 'Segredos'] },
+      { id: 'engenharia-de-dados-meio', nome: 'Engenharia de dados', nivel: 'meio', area: 'dados', notion: '2ef3c20ff9e14692bfe8d28c0536b011', praticas: 1, topicos: ['Modelagem dimensional', 'Dimensões que mudam', 'Arquitetura medalhão', 'Carga incremental', 'Qualidade de dados', 'dbt'] },
+      { id: 'seguranca-todos', nome: 'Segurança', nivel: 'todos', area: 'dev', notion: '5ac8ea83fe55468cb8009d6f10d271fa', praticas: 1, topicos: ['Senhas e dados sensíveis', 'OWASP Top 10', 'Dependências e modelagem de ameaças'] },
+      { id: 'frontend-todos', nome: 'Frontend', nivel: 'todos', area: 'dev', notion: 'f37adfdb0e22470b9d8d0de2f661de44', praticas: 1, topicos: ['HTML e CSS', 'JavaScript e TypeScript', 'React'] },
+    ],
+  },
+  {
+    nome: 'Java',
+    pedagio: ['API de entregas em Spring Boot', 'Respostas 201, 200, 404 e 400 nos casos certos', 'Testes com JUnit'],
+    paginas: [
+      { id: 'java-inicio', nome: 'Java', nivel: 'início', area: 'dev', notion: '5c51921a8a784abfb46dea296a57d6c0', praticas: 3, topicos: ['Sintaxe e tipos', 'Métodos e arrays', 'Orientação a objetos em Java', 'Exceções'] },
+      { id: 'java-meio', nome: 'Java', nivel: 'meio', area: 'dev', notion: '5cf386084ac64ea396af67f62ad2005c', praticas: 4, topicos: ['Collections e generics', 'Streams e lambdas', 'Records, enums e sealed', 'Maven ou Gradle', 'JUnit e Mockito', 'JDBC e JPA'] },
+      { id: 'java-avancado', nome: 'Java', nivel: 'avançado', area: 'dev', notion: '6f5ec5c082d34a828dd5e48acbb6acd2', praticas: 2, topicos: ['Spring Boot', 'Spring Security', 'Memória e concorrência na JVM'] },
+    ],
+  },
+  {
+    nome: 'Avançado',
+    pedagio: ['Um projeto com Spark na nuvem', 'Custo e desempenho medidos', 'Apresentação de dez minutos, como em uma entrevista'],
+    paginas: [
+      { id: 'sql-avancado', nome: 'SQL', nivel: 'avançado', area: 'dados', notion: '8e93009f7a0a4d0dad0d536274d8d163', praticas: 4, topicos: ['Índices', 'Plano de execução', 'Transações e isolamento', 'Particionamento'] },
+      { id: 'python-para-dados-avancado', nome: 'Python para dados', nivel: 'avançado', area: 'dados', notion: 'bdda965cfc3347619328a22c66c302cf', praticas: 2, topicos: ['DuckDB e Polars', 'Validação de dados'] },
+      { id: 'python-avancado', nome: 'Python', nivel: 'avançado', area: 'dev', notion: 'eb6aa3fb74114932b95dbd4c71b6e1df', praticas: 1, topicos: ['Decorators e geradores', 'Concorrência'] },
+      { id: 'power-bi-avancado', nome: 'Power BI', nivel: 'avançado', area: 'dados', notion: '9a52edf4da1d48bdbfa8de848517ef95', praticas: 2, topicos: ['Segurança por linha', 'Desempenho', 'Linguagem M', 'PBIP e Git'] },
+      { id: 'engenharia-de-dados-avancado', nome: 'Engenharia de dados', nivel: 'avançado', area: 'dados', notion: 'adbcb79a8b1348339b44abfd9049f186', praticas: 1, topicos: ['Orquestração com Airflow', 'Spark', 'Databricks e Delta Lake', 'Parquet e armazenamento em colunas', 'Data warehouse na nuvem', 'Streaming', 'Governança e LGPD'] },
+      { id: 'git-e-github-avancado', nome: 'Git e GitHub', nivel: 'avançado', area: 'dev', notion: 'e86daee66acc4f0db658190c861dae1c', praticas: 1, topicos: ['Proteção e versões'] },
+      { id: 'principios-de-software-avancado', nome: 'Princípios de software', nivel: 'avançado', area: 'dev', notion: '4edd45225d4140f5b622a337a4a2a054', praticas: 1, topicos: ['Arquitetura hexagonal e limpa', 'DDD', 'Desenho de sistemas'] },
+      { id: 'backend-e-apis-avancado', nome: 'Backend e APIs', nivel: 'avançado', area: 'dev', notion: '837426acd42f4a69b24730aece3dff57', praticas: 1, topicos: ['Cache e filas', 'Microsserviços'] },
+      { id: 'ci-cd-e-nuvem-avancado', nome: 'CI/CD e nuvem', nivel: 'avançado', area: 'dev', notion: '9f38d2c75d2245b389dfffdd01463048', praticas: 1, topicos: ['Nuvem', 'Infraestrutura como código', 'Kubernetes', 'Observabilidade'] },
+      { id: 'estatistica-avancado', nome: 'Estatística', nivel: 'avançado', area: 'dados', notion: 'f9ece8e8d5c741f7b05766439a9b74e2', praticas: 1, topicos: ['Testes de hipótese e A/B', 'Regressão e séries temporais', 'Introdução a machine learning'] },
+    ],
+  },
+];
